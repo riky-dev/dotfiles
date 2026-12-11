@@ -123,7 +123,10 @@ config.adjust_window_size_when_changing_font_size = false
 -- ==========================================
 -- Status Line: PWD & Git Branch Integration
 -- ==========================================
+-- Switched off: the tab bar is disabled and the title bar hidden, so nothing showed it,
+-- yet it ran git every second. Remove the --[[ and --]] lines around it to bring it back.
 
+--[[
 -- Check status every 1 second
 config.status_update_interval = 1000
 
@@ -222,6 +225,7 @@ wezterm.on('format-window-title', function(tab, pane, tabs, panes, config)
   end
   return title ~= "" and title or "wezterm"
 end)
+--]]
 
 -- Hide the tab title (e.g., "1: riky@thinkpa") on the top left
 wezterm.on('format-tab-title', function(tab, tabs, panes, config, hover, max_width)

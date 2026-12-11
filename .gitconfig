@@ -1,3 +1,13 @@
 [user]
 	name = riky-dev
 	email = 58308241+riky-dev@users.noreply.github.com
+[core]
+	editor = nano
+	pager = delta
+[interactive]
+	diffFilter = delta --color-only
+[delta]
+	navigate = true
+	line-numbers = true
+[merge]
+	conflictStyle = zdiff3
